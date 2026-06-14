@@ -1,4 +1,5 @@
-## Hi there 👋
+# Hola, soy Isabela 👋
+Estudiante de Ingeniería en Software.
 
 <!--
 **isabela160703-star/isabela160703-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
